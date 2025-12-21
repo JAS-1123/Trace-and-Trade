@@ -29,15 +29,9 @@ function App()
           "message": "Thanks for subscribing!",
         } 
       },
-        //Automatically subscribe to the new_app_version tag
-        // OneSignal.sendTag("new_app_version", "new_app_version", tagsSent => {
-        //   // Callback called when tag has finished sending
-        //   console.log('new_app_version TAG SENT', tagsSent);
-        // })
       );
     });
   },[])
-  // const name='Swarup K'
   return (
     <>
     <Router>
@@ -52,10 +46,8 @@ function App()
 
           <Route path='/:item'  component={ItemPage} exact />
         </ToastProvider>
-        {/* <Route path='*' component={NotFound}/> */}
       </Switch>
     </Router>
-    {/* <Signup/> */}
     </>
 
   )
